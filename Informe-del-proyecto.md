@@ -110,9 +110,9 @@ El microservicio de Certification se encarga de generar y gestionar los certific
 **3.5 Rating-service (Daniel Molina y Lucía Pérez)**  
 El microservicio de Rating se encarga de gestionar las valoraciones que los usuarios pueden dejar sobre los cursos que han completado en la plataforma. Su principal función es permitir a los usuarios calificar los cursos con una puntuación y añadir un comentario. Estos datos son utilizados para generar un promedio de valoración para cada curso, lo cual ayuda a otros usuarios a tomar decisiones informadas al elegir qué curso realizar.  
   
-_Microservicio implementado en este repositorio:_ Consultar más información sobre el mismo en el apartado "Home" de la Wiki.
-
 **3.6 Forum-service (Marta Reyes)**  
 El microservicio de Foro se encarga de gestionar los foros de cada curso en el que los usuarios pueden participar dejando sus mensajes o comentarios sobre los mismos. Tiene como objetivo principal ejecutar el papel de canal de comunicación entre los usuarios para resolver dudas o hacer comentarios de cualquier tipo sobre el curso.
+
+_Microservicio implementado en este repositorio:_ Consultar más información sobre el mismo en el apartado "Home" de la Wiki.
 
 **3.7 API-gateway (Juan Antonio Garcia Ruiz)**
